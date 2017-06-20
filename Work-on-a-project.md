@@ -1,5 +1,6 @@
 # Work on a project
 The home page shows you an overview of all projects you are currently working on.
+
 Select the one you want to use by clicking the fat green floating action button (![21_translatebutton](https://user-images.githubusercontent.com/1567462/27335985-8681a702-55ce-11e7-8457-042c41bb19ec.png)) with the translate symbol.
 
 This will open the translation page:
