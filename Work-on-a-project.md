@@ -58,8 +58,19 @@ And you are not allowed to add placeholders.
 ![17_warning_tag](https://user-images.githubusercontent.com/1567462/27333856-a124eb84-55c7-11e7-95a5-580280f581ca.png)
 
 ![18_warning_ph](https://user-images.githubusercontent.com/1567462/27333857-a14eebe6-55c7-11e7-8e3e-3534949fa967.png)
- 
-## Finish your work
-You are now ready to give back the translator.
 
-Continue with [[Finish your work]]
+For ICU Messages there is a special editor that knows what parts of the message can be translated:
+
+![10_icu_normalized_on](https://user-images.githubusercontent.com/1567462/27330675-bed77d16-55ba-11e7-818f-3f777645088b.png)
+
+This is an example of an ICU plural message. You can translate the 3 included messages, but you cannot change the selectory (`=0`, `=1`, `other`).
+
+Again, if you switch of normalization mode you end up with the native message:
+
+![11_icu_normalized_off](https://user-images.githubusercontent.com/1567462/27330671-bec8caa0-55ba-11e7-8ab5-c1c523b084c5.png)
+
+## Export your work
+When you walked through all messages and translated them the status finally shows `100% translated`.
+You are now ready to give back the translation file to the translator.
+
+Continue with [[Export your work]]
