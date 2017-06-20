@@ -7,21 +7,24 @@ At first start, this will be an empty page.
 
 You can create a new project here by pressing the button `Create a new project`.
 
+The next screenshot shows the dialog that opens.
 For a new project you just choose an arbitrary **project name** and you select a **translation file** you want to translate.
  
+![2_file_selected](https://user-images.githubusercontent.com/1567462/27330664-bead3d8a-55ba-11e7-9b2b-8087f24d7f3b.png)
+
+## What does Upload mean here?
 >Tiny Translator is a web application running in your browser.
 This implies that it has no direct access to any files on your computer.
 Selecting a translation file therefore is technically an **upload** of a file.
-But upload does not mean, that your selected file is sent to any server.
-In fact Tiny Translator does not send any data to the internet.
+But upload does not mean that your selected file is sent to any server.
+In fact Tiny Translator **does not send any data to the internet**.
 
-![2_file_selected](https://user-images.githubusercontent.com/1567462/27330664-bead3d8a-55ba-11e7-9b2b-8087f24d7f3b.png)
-
-You will then see the status of the selected translation file.
+After upload you see the status of the selected translation file.
 It will show you the source and target language.
 It will also show you the number of messages contained in the file and the number of messages that are not translated until now.
 (These are the ones you have to work on).
 
+## Some XMB/XTB specials
 ![3_xtb_selected](https://user-images.githubusercontent.com/1567462/27330665-bead9898-55ba-11e7-9016-e3c37e236ef8.png)
 
 >In case of xmb/xtb files there is not one file containing messages and there translations, but there are 2 files.
