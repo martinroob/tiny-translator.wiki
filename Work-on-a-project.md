@@ -30,8 +30,36 @@ The simplest case of a message to translate is just a small piece of text.
 But there can be some structure.
 The text can contain **placeholders**, variable parts that will be filled at runtime with some values.
 The text can contain some **formatting** like bold face or italic.
+And the text can contain **ICU messages**
 
 All these cases are handled by some special XML markup in the message.
 The exact markup depends on the format of the translation file.
 So XLIFF 1.2 uses a special markup, XLIFF 2.0 uses another totally different one, and XMB/XTB uses a third one.
 
+If you switch on the toggle button `Normalization mode` you see a format independend message:
+
+![8_normalized_on](https://user-images.githubusercontent.com/1567462/27330667-beae54a4-55ba-11e7-8175-64d7b28cea2a.png)
+
+The normalized format is quite simple.
+* Placeholders are shown as `{{0}}` `{{1}}` ...
+* formatting markup is shown as simple html like `<b>a bold text</b>` or `a line<br/>second line`.
+* for ICU Messages there is a special editor
+
+If you deselect the toggle button `Normalization mode`, you can see the native markup:
+
+![9_normalized_off](https://user-images.githubusercontent.com/1567462/27330670-bec4313e-55ba-11e7-9ed4-291b041e4448.png)
+
+(The screenshot shows the markup of a placeholder in XLIFF 1.2 format).
+
+In normalization mode there are some checks for potential errors or warnings.
+For example, you should not add or remove any markup in your translation, that was not contained in the original.
+And you are not allowed to add placeholders.
+
+![17_warning_tag](https://user-images.githubusercontent.com/1567462/27333856-a124eb84-55c7-11e7-95a5-580280f581ca.png)
+
+![18_warning_ph](https://user-images.githubusercontent.com/1567462/27333857-a14eebe6-55c7-11e7-8e3e-3534949fa967.png)
+ 
+## Finish your work
+You are now ready to give back the translator.
+
+Continue with [[Finish your work]]
