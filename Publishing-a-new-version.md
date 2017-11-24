@@ -17,10 +17,11 @@ This page is a checklist of what to do for publishing a new version.
   * Check it by clicking the link on Readme page [Tiny Translator](https://martinroob.github.io/tiny-translator)
 * Publishing to Docker Hub
   * Be sure, everything is commited, tagged, and working.
-  * Build image for version x: `docker build -t tiny-translator:0.x .`
-  * Build it as "latest": `docker build -t tiny-translator:latest .`
   * `export DOCKER_ID_USER="martinroob"`
-  * `docker tag  tiny-translator:0.x $DOCKER_ID_USER/tiny-translator:0.x`
+  * `export VERSION=0.x` (set to current version)
+  * Build image for version x: `docker build -t tiny-translator:$VERSION .`
+  * Build it as "latest": `docker build -t tiny-translator:latest .`
+  * `docker tag  tiny-translator:$VERSION $DOCKER_ID_USER/tiny-translator:$VERSION`
   * `docker tag  tiny-translator:latest  $DOCKER_ID_USER/tiny-translator:latest`
-  * `docker push $DOCKER_ID_USER/tiny-translator:0.x`
+  * `docker push $DOCKER_ID_USER/tiny-translator:$VERSION`
   * `docker push $DOCKER_ID_USER/tiny-translator:latest`
