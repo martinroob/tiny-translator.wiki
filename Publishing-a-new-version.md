@@ -6,6 +6,13 @@ This page is a checklist of what to do for publishing a new version.
   * extract i18n and commit
   * (for last test) use new version to translate newly generated texts in German and Russian (French is auto translated)
   * copy back changed translation files, commit and rebuild (`rpm build-prod`).
-  * push to Git Hub and merge pull request to master
+  * push to Git Hub and merge pull request to master, delete the feature branch
+  * `git checkout master; git pull`
+  * tag it with actual version: `git tag v0.10.0`, `git push --tags`
 * Publishing to Git Hub Pages
+  * Be sure, everything is commited, tagged, and working.
+  * `npm run build-prod`
+  * `export HOME=/c/users/martin` (on my pc only)
+  * `angular-cli-ghpages --no-silent`
+  * Check it by clicking the link on Readme page [Tiny Translator](https://martinroob.github.io/tiny-translator)
 * Publishing to Docker Hub
